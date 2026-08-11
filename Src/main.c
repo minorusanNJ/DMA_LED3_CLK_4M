@@ -3,10 +3,12 @@
 #include "gpio.h"
 #include "dma.h"
 #include "tim2.h"
+#include "clk.h"
+
 
 int main(void)
 {
-
+	clk_4m_init();
     GPIO_Init();
     DMA_Init();
     TIM2_Init();

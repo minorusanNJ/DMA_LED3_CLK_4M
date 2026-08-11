@@ -3,7 +3,7 @@
 void TIM2_Init(void)
 {
     RCC->APB1ENR |= RCC_APB1ENR_TIM2EN;
-    TIM2->PSC = 15;
+    TIM2->PSC = 3;//15;
     TIM2->ARR = 999999;
     TIM2->CCR1 = oc_table[0];
     TIM2->CCMR1 &= ~(7U << 4);
